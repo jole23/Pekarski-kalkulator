@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Pekarski kalkulator</string>
+    <string name="calculate">Izračunaj</string>
+    <string name="enter_weight">Unesi količinu testa (g)</string>
+    <string name="invalid_weight">Unesi validnu količinu!</string>
+</resources>
